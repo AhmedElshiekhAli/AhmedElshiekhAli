@@ -95,16 +95,14 @@
 ---
 
 <div align="center">
-  <h3>🐍 My Contributions</h3>
+ <h3>🐍 My Contributions</h3>
   <img src="https://img.shields.io/badge/Snake%20Contribution-Graph-25E045?style=for-the-badge&logo=githubactions&logoColor=black" alt="Snake Contribution Badge"/>
   <br/><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AhmedElshiekhAli/AhmedElshiekhAli/output/pacman-contribution-graph-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AhmedElshiekhAli/AhmedElshiekhAli/output/pacman-contribution-graph.svg"/>
-    <img alt="Contribution Graph" src="https://raw.githubusercontent.com/AhmedElshiekhAli/AhmedElshiekhAli/output/pacman-contribution-graph.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AhmedElshiekhAli/AhmedElshiekhAli/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AhmedElshiekhAli/AhmedElshiekhAli/output/github-contribution-grid-snake.svg"/>
+    <img alt="Snake Contribution Graph" src="https://raw.githubusercontent.com/AhmedElshiekhAli/AhmedElshiekhAli/output/github-contribution-grid-snake.svg"/>
   </picture>
-
-  <br/><br/>
 
   <h3>⚡ Keep Learning. Keep Building. Keep Growing.</h3>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=00F7FF&height=100&section=footer" width="100%" alt="Footer"/>
