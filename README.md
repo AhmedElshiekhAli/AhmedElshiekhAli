@@ -36,7 +36,7 @@
 
 - 🎓 Computer Science Student at El Shorouk Academy.
 - 💡 Passionate about Software Engineering and Problem Solving.
-- 🧠 Solved **600+ Programming Problems**.
+- 🧠 Solved **900+ Programming Problems**.
 - 🏆 ECPC Participant — Solved 5 problems with my team.
 - 💻 Currently learning **C# & .NET Backend Development**.
 - 🎯 My Goal: Become a **Full Stack .NET Developer**.
