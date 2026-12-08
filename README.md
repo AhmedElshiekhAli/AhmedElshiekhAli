@@ -13,7 +13,7 @@
 
 ### 📤 Find me on
 <p align="left">
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="ab8497910@gmail.com">
     <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/gmail-icon.png" height="45" alt="Gmail"/>
   </a> &nbsp;
   <a href="https://www.linkedin.com/">
@@ -22,10 +22,10 @@
   <a href="https://github.com/AhmedElshiekhAli">
     <img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub"/>
   </a> &nbsp;
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
+  <a href="https://leetcode.com/u/TuBYuV45pl/">
     <img src="https://leetcode.com/static/images/LeetCode_logo_rvs.png" height="45" alt="LeetCode"/>
   </a> &nbsp;
-  <a href="https://codeforces.com/profile/ahmedElshiekh010">
+  <a href="https://codeforces.com/profile/Ahmed_El_Shiekh">
     <img src="https://cdn.iconscout.com/icon/free/png-256/free-code-forces-logo-icon-svg-png-download-2944796.png" height="45" alt="Codeforces"/>
   </a>
 </p>
