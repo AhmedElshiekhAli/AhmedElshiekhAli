@@ -13,7 +13,7 @@
 
 ### 📤 Find me on
 <p align="left">
-  <a href="ab8497910@gmail.com">
+  <a href="mailto:ab8497910@gmail.com">
     <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/gmail-icon.png" height="45" alt="Gmail"/>
   </a> &nbsp;
   <a href="https://www.linkedin.com/">
