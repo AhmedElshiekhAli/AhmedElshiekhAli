@@ -1,4 +1,4 @@
-# Hi there, I'm Ahmed Elshiekh 👋
+# Hi there, I'm Ahmed Abdelmejeed 👋
 
 ### Computer Science Student | Competitive Programmer | .NET Backend Developer
 
