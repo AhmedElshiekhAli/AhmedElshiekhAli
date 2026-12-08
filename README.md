@@ -24,7 +24,7 @@
 ### 🛠️ Languages & Technologies
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,js,html,css,bootstrap,react,dotnet,visualstudio,mssql,git,github,linux,vscode&perline=7" alt="Tech Stack"/>
+  <img src="https://skillicons.dev/icons?i=cpp,cs,js,html,css,bootstrap,react,dotnet,visualstudio,git,github,linux,vscode&perline=7" alt="Tech Stack"/>
 </div>
 
 ---
@@ -32,10 +32,11 @@
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AhmedElshiekhAli&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
   <img height="165" src="https://streak-stats.demolab.com/?user=AhmedElshiekhAli&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-  <br/>
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedElshiekhAli&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/C%23%20%26%20.NET-Backend-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C# and .NET"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-Problem%20Solving-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JS-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Frontend"/>
 </div>
 
 ---
@@ -44,10 +45,10 @@
 
 <div align="center">
   <a href="https://codeforces.com/profile/ahmedElshiekh010">
-    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=ahmedElshiekh010&theme=tokyonight" alt="Codeforces Stats"/>
+    <img src="https://img.shields.io/badge/Codeforces-ahmedElshiekh010-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Handle"/>
   </a>
-  <br/><br/>
   <img src="https://img.shields.io/badge/600%2B-Problems%20Solved-00F7FF?style=for-the-badge&logo=codeforces&logoColor=white" alt="Problems Solved"/>
+  <img src="https://img.shields.io/badge/ECPC-5%20Problems%20Solved-FFD700?style=for-the-badge&logo=trophy&logoColor=black" alt="ECPC"/>
 </div>
 
 ---
@@ -56,7 +57,7 @@
 
 <div align="center">
   <a href="https://github.com/AhmedElshiekhAli/E-commers">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AhmedElshiekhAli&repo=E-commers&theme=tokyonight&hide_border=true" alt="E-Commerce Project"/>
+    <img src="https://img.shields.io/badge/Featured%20Project-E--commers-00F7FF?style=for-the-badge&logo=github&logoColor=black" alt="E-Commerce Project"/>
   </a>
 </div>
 
