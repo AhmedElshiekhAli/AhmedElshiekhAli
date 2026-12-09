@@ -114,7 +114,7 @@
   <img src="https://img.shields.io/badge/600%2B-Problems%20Solved-00F7FF?style=for-the-badge&logo=codeforces&logoColor=white" alt="Problems Solved"/>
   <img src="https://img.shields.io/badge/ECPC-5%20Problems%20Solved-FFD700?style=for-the-badge&logo=trophy&logoColor=black" alt="ECPC"/>
   <br/><br/>
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
+  <a href="https://leetcode.com/u/TuBYuV45pl/">
     <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=tokyonight&font=Fira%20Code" alt="LeetCode Stats"/>
   </a>
 </div>
