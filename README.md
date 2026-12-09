@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Ahmed Elshiekh 👋</h1>
 <h2 align="center">Computer Science Student | Competitive Programmer | .NET Developer</h2>
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=ahmedelshiekhali&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202288504%3Fu%3D2696708ebc9ffd5314d3a7d80e9540f660dced11%26v%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=ahmedelshiekhali&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202288504%3Fu%3D2696708ebc9ffd5314d3a7d80e9540f660dced11%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of AhmedAbdelmejeed 's projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=ahmedelshiekhali&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=ahmedelshiekhali&mode=dark&v=2026-11-11" width="100%" alt="AhmedAbdelmejeed 's repositories as a metro map, one line per language" />
 </picture>
 <div align="center">
   <a href="https://www.google.com/search?q=Ahmed+Elshiekh">
