@@ -1,6 +1,9 @@
 <h1 align="center">Hi, I'm Ahmed Elshiekh 👋</h1>
 <h2 align="center">Computer Science Student | Competitive Programmer | .NET Developer</h2>
-
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=ahmedelshiekhali&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202288504%3Fu%3D2696708ebc9ffd5314d3a7d80e9540f660dced11%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=ahmedelshiekhali&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202288504%3Fu%3D2696708ebc9ffd5314d3a7d80e9540f660dced11%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of AhmedAbdelmejeed 's projects" />
+</picture>
 <div align="center">
   <a href="https://www.google.com/search?q=Ahmed+Elshiekh">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&height=50&lines=600%2B+Problems+Solved;Competitive+Programming;C%23+%26+.NET+Developer;Backend+Development+Enthusiast;Always+Learning+%26+Building" alt="Typing SVG"/>
@@ -44,11 +47,45 @@
 
 ---
 
-### 🛠️ Languages & Technologies
+## 🛠️ Languages & Tools
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,js,html,css,bootstrap,react,dotnet,visualstudio,git,github,linux,vscode&perline=7" alt="Tech Stack"/>
-</div>
+> ## Programming Languages
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="48" height="48" style="margin: 4px;" />
+</p>
+
+> ## Backend
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" alt=".NET" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" width="48" height="48" style="margin: 4px;" />
+</p>
+
+> ## Database
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" />
+</p>
+
+> ## DevOps & Cloud
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="Nginx" width="48" height="48" style="margin: 4px;" />
+</p>
+
+> ## Tools
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-original.svg" alt="Visual Studio" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/clion/clion-original.svg" alt="CLion" width="48" height="48" style="margin: 4px;" />
+</p>
 
 ---
 
